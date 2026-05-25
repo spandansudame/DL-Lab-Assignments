@@ -4,7 +4,7 @@ A comprehensive collection of deep learning implementations covering fundamental
 
 ## Overview
 
-This repository contains detailed implementations of core deep learning concepts using TensorFlow and Python. Each assignment focuses on specific architectures and techniques essential for understanding modern deep learning systems.
+This repository contains detailed implementations of core deep learning concepts using TensorFlow and Python. Each assignment focuses on specific architectures and techniques essential for understanding deep learning fundamentals and advanced applications.
 
 ## Assignments
 
@@ -29,21 +29,36 @@ Development of GANs for generative modeling and synthetic data generation.
 ### Assignment 7: Transfer Learning with Pre-trained Models
 Application of pre-trained deep learning models (VGG, ResNet) for prediction tasks and transfer learning techniques.
 
-## Technologies
+## Technology Stack
 
 - **Framework**: TensorFlow
 - **Language**: Python
-- **Notebook Format**: Jupyter Notebooks
+- **Primary Format**: Jupyter Notebooks
+- **Libraries**: NumPy, Matplotlib, Seaborn, scikit-learn
 
 ## Getting Started
 
-To explore these assignments:
+Clone the repository:
 
-1. Clone the repository
-2. Install required dependencies (TensorFlow, NumPy, Matplotlib, etc.)
-3. Open the respective Jupyter notebooks for each assignment
-4. Execute cells sequentially to understand the implementations
+```bash
+git clone https://github.com/spandansudame/DL-Lab-Assignments.git
+cd DL-Lab-Assignments
+```
+
+Install required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Open Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Navigate to the desired assignment notebook and execute cells sequentially to understand the implementations.
 
 ## License
 
-This repository is provided for educational purposes.
+This repository is provided for educational purposes and is available under the MIT License.
